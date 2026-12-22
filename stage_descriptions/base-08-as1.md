@@ -29,7 +29,7 @@ vocabulary: its 50,000 merges and the ID of every token. With those, the text
 [15496, 995]
 ```
 
-The text ` Hello world`, with a leading space, encodes as:
+The text `" Hello world"`, with a leading space, encodes as:
 
 ```json
 [18435, 995]
@@ -42,7 +42,7 @@ The text `strawberry strawberry` encodes as:
 ```
 
 The first `strawberry` has no space before it and splits into `st`, `raw`, and
-`berry`. The second one includes its space, and ` strawberry` is a single token.
+`berry`. The second one includes its space, and `" strawberry"` is a single token.
 
 ### GPT-2's files
 
